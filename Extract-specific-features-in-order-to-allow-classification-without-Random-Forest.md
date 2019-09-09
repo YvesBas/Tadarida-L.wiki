@@ -2,11 +2,11 @@
 
 This example describes a workflow for the example of corncrake calls (_Crex crex_)
 
-### AIMS:
+### AIMS
 * to extract DSEs (detected sound events) and their features from WAV-files of _Crex crex_
 * to use the helpful features to automatically classify WAV files with detected _Crex crex_
 
-### DATABASIS
+### DATABASIS FOR THIS EXAMPLE
 * Field audio recordings made with [microSoundRecorder hardware and software](https://forum.pjrc.com/threads/52175-Audio-Recording-Logging-to-SD-card-gt-microSoundRecorder?p=208945&viewfull=1#post208945)
 * WAV-format, 48ksps sample rate, 10 - 22kHz unfiltered audio
 * 20 sites in Eastern Germany, Osterzgebirge
@@ -21,9 +21,9 @@ Because of the large amount of WAV files and hence the resulting analysis time, 
 * 10 sites [12, 14, 03, 11, 15, 16, AM01, 02, 09, 17]
 * only 21st June, 23:00 to 22nd June, 04:00h 2019
 * split one-minute-WAV-files into 5-sec files for better and faster treatment with TADARIDA-L
---> Kaleidoscope Viewer (free version) can be used [HERE](https://www.wildlifeacoustics.com/products/kaleidoscope-pro)
+--> Kaleidoscope Viewer (free version) can be used for fast splitting of the files [HERE](https://www.wildlifeacoustics.com/products/kaleidoscope-pro)
 
-### Settings: 
+_** Settings for Kaleidoscope: **_
 INPUTS:
 * choose input directory
 * WAV files, 1x time expansion factor
