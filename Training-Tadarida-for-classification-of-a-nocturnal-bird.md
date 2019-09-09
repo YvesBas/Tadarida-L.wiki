@@ -1,5 +1,4 @@
-## Using Tadarida-L to extract specific features in order to allow classification without subsequent Random Forest
-
+## Training Tadarida for classification of a nocturnal bird
 This example describes a workflow for the example of [corncrake](https://en.wikipedia.org/wiki/Corn_crake) calls (_Crex crex_):
 
 ![Corncrake (Crex crex) spectrogram](https://user-images.githubusercontent.com/14326464/64537795-cbe6f780-d31b-11e9-93a7-826ec613afad.png) 
@@ -8,7 +7,7 @@ This example describes a workflow for the example of [corncrake](https://en.wiki
 
 ### AIMS
 * to extract DSEs (detected sound events) and their features from WAV-file training set of _Crex crex_ files
-* Identify those helpful features to automatically detect _Crex crex_ in WAV files
+* Label the DSEs with "Crecre" or "noise"
 
 ### DATABASIS FOR THIS EXAMPLE
 * Field audio recordings made with [microSoundRecorder hardware and software](https://forum.pjrc.com/threads/52175-Audio-Recording-Logging-to-SD-card-gt-microSoundRecorder?p=208945&viewfull=1#post208945)
@@ -39,4 +38,21 @@ _**Settings for Kaleidoscope:**_
 * Settings: 1x time expansion, 1x time expansion, low frequency mode
 * Set "Parallelism" according to the processor power of your computer, default is 4
 * Processing this subset of files took about 100 minutes on an i5 6200-U 2.4GHz laptop with 2 kernels and 8GB RAM
+
+3.) LABELLING WITH TADARIDA-L
+
+* about 100 files were chosen (about 10 files from every recorder)
+* Species: Crecre is abbr. for Crex crex
+* Type: terr is territorial call
+* Confidence: 3 means low risk of misidentification [sometimes the wav-file had to be played in VLC to ensure proper ID]
+* all noise sound events were labeled as "noise", "mec" = mechanical, "3"
+* Region is "Germany_Saxony"
+* Site: each recorder is defined as a separate site in order to allow the Random Forest algorithm to properly bootstrap
+
+4.) ADDING OTHER PREVIOUSLY LABELLED DATA to the reference data base
+
+* 
+
+5.) Building the Classifier
+
 *  
