@@ -4,7 +4,7 @@ This example describes a workflow for the example of [corncrake](https://en.wiki
 
 ![Corncrake (Crex crex) spectrogram](https://user-images.githubusercontent.com/14326464/64537795-cbe6f780-d31b-11e9-93a7-826ec613afad.png) 
 
-[Corncrake call](https://github.com/YvesBas/Tadarida-L/files/3590915/Zinnwald_Saxony_WK12_2019_06_21_23_34_24.zip)
+[Corncrake call example](https://github.com/YvesBas/Tadarida-L/files/3590915/Zinnwald_Saxony_WK12_2019_06_21_23_34_24.zip)
 
 ### AIMS
 * to extract DSEs (detected sound events) and their features from WAV-files of _Crex crex_
