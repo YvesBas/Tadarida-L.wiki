@@ -7,7 +7,7 @@ This example describes a workflow for the example of corncrake calls (_Crex crex
 * to use the helpful features to automatically classify WAV files with detected _Crex crex_
 
 ### DATABASIS
-* Field audio recordings made with microSoundRecorder [HERE](https://github.com/WMXZ-EU/microSoundRecorder/wiki)
+* Field audio recordings made with microSoundRecorder [HARDWARE AND SOFTWARE HERE](https://forum.pjrc.com/threads/52175-Audio-Recording-Logging-to-SD-card-gt-microSoundRecorder?p=208945&viewfull=1#post208945)
 * WAV-format, 48ksps sample rate, 10 - 22kHz unfiltered audio
 * 20 sites in Eastern Germany, Osterzgebirge
 * each site has been surveyed for at least 5 nights [19:00 to 08:00]
