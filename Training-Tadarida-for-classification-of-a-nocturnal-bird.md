@@ -18,7 +18,7 @@ This example describes a workflow for the example of [corncrake](https://en.wiki
 * in total, about 400Gbytes of WAV file data were produced
 
 ### ANALYSIS STEPS
-Because of the large amount of WAV files and hence the resulting analysis time, we first used a subsample of the WAV files for feature extraction. We chose only files from those sites where _Crex crex_ was known to occur:
+Because of the large amount of WAV files and hence the expected resulting large time required for the analysis, we first used a subsample of the WAV files for feature extraction. We chose only files from those sites where _Crex crex_ was known to occur:
 
 1.) SUBSAMPLES for FEATURE EXTRACTION
 * 10 sites [12, 14, 03, 11, 15, 16, AM01, 02, 09, 17]
