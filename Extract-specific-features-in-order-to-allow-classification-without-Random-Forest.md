@@ -24,6 +24,7 @@ Because of the large amount of WAV files and hence the resulting analysis time, 
 --> Kaleidoscope Viewer (free version) can be used for fast splitting of the files [HERE](https://www.wildlifeacoustics.com/products/kaleidoscope-pro)
 
 _**Settings for Kaleidoscope:**_
+
 INPUTS:
 * choose input directory
 * WAV files, 1x time expansion factor
