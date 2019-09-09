@@ -23,7 +23,7 @@ Because of the large amount of WAV files and hence the resulting analysis time, 
 * split one-minute-WAV-files into 5-sec files for better and faster treatment with TADARIDA-L
 --> Kaleidoscope Viewer (free version) can be used for fast splitting of the files [HERE](https://www.wildlifeacoustics.com/products/kaleidoscope-pro)
 
-_** Settings for Kaleidoscope: **_
+_**Settings for Kaleidoscope:**_
 INPUTS:
 * choose input directory
 * WAV files, 1x time expansion factor
