@@ -17,15 +17,16 @@ This example describes a workflow for the example of corncrake calls (_Crex crex
 ### ANALYSIS STEPS
 Because of the large amount of WAV files and hence the resulting analysis time, we first used a subsample of the WAV files for feature extraction. We chose only files from those sites where _Crex crex_ was known to occur:
 
-SUBSAMPLE for FEATURE EXTRACTION
+1.) SUBSAMPLES for FEATURE EXTRACTION
 * 10 sites [12, 14, 03, 11, 15, 16, AM01, 02, 09, 17]
 * only 21st June, 23:00 to 22nd June, 04:00h 2019
 * split one-minute-WAV-files into 5-sec files for better and faster treatment with TADARIDA-L
 --> Kaleidoscope Viewer (free version) can be used [HERE](https://www.wildlifeacoustics.com/products/kaleidoscope-pro)
-Settings: 
+
+### Settings: 
 INPUTS:
 * choose input directory
-* WAV files, 1x time expansoin factor
+* WAV files, 1x time expansion factor
 OUTPUTS:
 * choose output directory 
 * split to max duration, seconds: set this to 5 seconds
@@ -36,3 +37,4 @@ OUTPUTS:
 * Extract GPS disabled
 --> After that you should have successfully splitted your WAV files into 5 second chunks
 
+2.) FEATURE EXTRACTION USING TADARIDA-L
