@@ -1,6 +1,6 @@
 ## Using Tadarida-L to extract specific features in order to allow classification without subsequent Random Forest
 
-This example describes a workflow for the example of corncrake calls (_Crex crex_)
+This example describes a workflow for the example of [corncrake](https://en.wikipedia.org/wiki/Corn_crake) calls (_Crex crex_). Click here to hear such a call: 
 
 ### AIMS
 * to extract DSEs (detected sound events) and their features from WAV-files of _Crex crex_
