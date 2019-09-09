@@ -47,5 +47,5 @@ OUTPUTS:
 * 18160 files (8.5Gybtes) with 5 seconds length each were treated with TADARIDA-L version 2.1
 * Settings: 1x time expansion, 1x time expansion, low frequency mode
 * Set "Parallelism" according to the processor power of your computer, default is 4
-* Processing this subset of files took about 80 minutes on an i5 6200-U 2.4GHz laptop with 2 kernels and 8GB RAM
+* Processing this subset of files took about 100 minutes on an i5 6200-U 2.4GHz laptop with 2 kernels and 8GB RAM
 *  
