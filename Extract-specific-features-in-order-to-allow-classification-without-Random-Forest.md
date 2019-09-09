@@ -29,17 +29,8 @@ Because of the large amount of WAV files and hence the resulting analysis time, 
 
 _**Settings for Kaleidoscope:**_
 
-INPUTS:
-* choose input directory
-* WAV files, 1x time expansion factor
-OUTPUTS:
-* choose output directory 
-* split to max duration, seconds: set this to 5 seconds
-* WAV files, split channels
-* None compression
-* do not tick ZC files
-* disable noise filtering
-* Extract GPS disabled
+![Kaleidoscope settings for splitting files into 5 sec chunks](https://user-images.githubusercontent.com/14326464/64538734-6dbb1400-d31d-11e9-96b9-7f0a92b0a48c.PNG)
+ 
 --> After that you should have successfully splitted your WAV files into 5 second chunks
 
 2.) FEATURE EXTRACTION USING TADARIDA-L
