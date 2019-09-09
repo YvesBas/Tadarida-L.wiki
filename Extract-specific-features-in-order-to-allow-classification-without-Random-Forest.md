@@ -7,8 +7,8 @@ This example describes a workflow for the example of [corncrake](https://en.wiki
 [Corncrake call example](https://github.com/YvesBas/Tadarida-L/files/3590915/Zinnwald_Saxony_WK12_2019_06_21_23_34_24.zip)
 
 ### AIMS
-* to extract DSEs (detected sound events) and their features from WAV-files of _Crex crex_
-* to use the helpful features to automatically classify WAV files with detected _Crex crex_
+* to extract DSEs (detected sound events) and their features from WAV-file training set of _Crex crex_ files
+* Identify those helpful features to automatically detect _Crex crex_ in WAV files
 
 ### DATABASIS FOR THIS EXAMPLE
 * Field audio recordings made with [microSoundRecorder hardware and software](https://forum.pjrc.com/threads/52175-Audio-Recording-Logging-to-SD-card-gt-microSoundRecorder?p=208945&viewfull=1#post208945)
