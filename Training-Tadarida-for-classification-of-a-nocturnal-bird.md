@@ -60,7 +60,7 @@ In order for the Random Forest algorithm (in Tadarida-C) to work optimally, it i
 
 We start by preparing the input files for the Classifier script:
 
-* VarSel.csv, in this file all the features that we choose to discriminate the species/groups can be selected. In order to produce such a file, open one of your .ta-files and copy the column names into an Excel sheet (transpose them, so that one line corresponds to one feature). Then delete the lines FileName, CallNum, Version, FileDur, SampleRate and save the file as VarSel.csv
+* VarSel.csv, in this file all the features that we choose to discriminate the species/groups can be selected. In order to produce such a file, open one of your .ta-files and copy the column names into an Excel sheet (transpose them, so that one line corresponds to one feature). Then delete the lines FileName, CallNum, Version, FileDur, SampleRate and save the file as VarSel.csv [format .csv (MS-DOS)]
 
 * SpeciesList.csv, use the file that is on github. It contains many species, also probably those that are not in your dataset. Leave all species in the file and add a species, if you labelled a species in your dataset that is not contained in that file. Save the file as SpeciesList.csv
 
