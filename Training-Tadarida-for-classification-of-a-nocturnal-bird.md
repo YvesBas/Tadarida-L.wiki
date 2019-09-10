@@ -1,9 +1,9 @@
 ## Training Tadarida for classification of a nocturnal bird
 This example describes a workflow for the example of [corncrake](https://en.wikipedia.org/wiki/Corn_crake) calls (_Crex crex_):
 
-![Corncrake (Crex crex) spectrogram](https://user-images.githubusercontent.com/14326464/64537795-cbe6f780-d31b-11e9-93a7-826ec613afad.png) 
+![Corncrake (_Crex crex_) spectrogram](https://user-images.githubusercontent.com/14326464/64537795-cbe6f780-d31b-11e9-93a7-826ec613afad.png) 
 
-[Corncrake call example](https://github.com/YvesBas/Tadarida-L/files/3590915/Zinnwald_Saxony_WK12_2019_06_21_23_34_24.zip)
+[Corncrake (_Crex crex_) call example](https://github.com/YvesBas/Tadarida-L/files/3590915/Zinnwald_Saxony_WK12_2019_06_21_23_34_24.zip)
 
 ### AIMS
 * to extract DSEs (detected sound events) and their features from WAV-file training set of _Crex crex_ files
@@ -11,8 +11,8 @@ This example describes a workflow for the example of [corncrake](https://en.wiki
 
 ### DATABASIS FOR THIS EXAMPLE
 * Field audio recordings made with [microSoundRecorder hardware and software](https://forum.pjrc.com/threads/52175-Audio-Recording-Logging-to-SD-card-gt-microSoundRecorder?p=208945&viewfull=1#post208945)
-* WAV-format, 48ksps sample rate, 10 - 22kHz unfiltered audio
-* 20 sites in Eastern Germany, Osterzgebirge
+* WAV-format, 48ksps sample rate, 50Hz - 22kHz unfiltered audio
+* 20 sites in Eastern Germany, Saxony, Osterzgebirge
 * each site has been surveyed for at least 5 nights [19:00 to 08:00]
 * recordings were made like this: 1 min recording, 1 min recording, 2 min pause 
 * in total, about 400Gbytes of WAV file data were produced
@@ -51,7 +51,7 @@ _**Settings for Kaleidoscope:**_
 
 4.) ADDING OTHER PREVIOUSLY LABELLED DATA to the reference data base
 
-* 
+In order for the Random Forest algorithm (in Tadarida-C) to work optimally, it is useful to train a Classifier with many different sounds, not only the desired species (_Crex crex_ in this case) and noise events, but also other species. For this purpose, we used already labelled data for other species emitting sound in the audible range. This data was provided by NN and consisted of about 60Gbytes of WAV data. These data were previously treated in the same way as the _Crex crex_ data [detection of sound events with feature extraction and subsequent manual labelling]
 
 5.) Building the Classifier
 
