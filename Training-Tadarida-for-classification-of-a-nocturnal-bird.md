@@ -1,4 +1,3 @@
-## Training Tadarida for classification of a nocturnal bird
 This example describes a workflow for the example of [corncrake](https://en.wikipedia.org/wiki/Corn_crake) calls (_Crex crex_):
 
 ![Corncrake (_Crex crex_) spectrogram](https://user-images.githubusercontent.com/14326464/64537795-cbe6f780-d31b-11e9-93a7-826ec613afad.png) 
