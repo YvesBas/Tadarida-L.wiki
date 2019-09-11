@@ -8,5 +8,15 @@ For steps 1.), the program Kaleidoscope was used. Steps 2.) and 3.) are performe
 
 ### 1.) preparing the WAV files
 
+* we split the existing one-minute-WAV-files into 5-sec files for better and faster treatment with TADARIDA-L
+--> [Kaleidoscope Viewer](https://www.wildlifeacoustics.com/products/kaleidoscope-pro) (free version) can be used for fast splitting of the files. Optimally, you would set your audio field recorder to 5 seconds length per file.
+
+_**Settings for Kaleidoscope:**_
+
+![Kaleidoscope settings for splitting files into 5 sec chunks](https://user-images.githubusercontent.com/14326464/64538734-6dbb1400-d31d-11e9-96b9-7f0a92b0a48c.PNG)
+ 
+--> After that you should have successfully splitted your WAV files into 5 second chunks
+
+### 2.) & 3.) detecting sound events (DSEs) and extracting features and storage in .ta-files
 
 
