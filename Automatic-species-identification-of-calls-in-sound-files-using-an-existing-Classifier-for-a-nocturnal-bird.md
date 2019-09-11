@@ -19,4 +19,8 @@ _**Settings for Kaleidoscope:**_
 
 ### 2.) & 3.) detecting sound events (DSEs) and extracting features and storage in .ta-files
 
+* the files (about 40Gbytes) were treated with the GUI-based TADARIDA-L version 2.1
+* Settings: 1x time expansion, 1x time expansion, low frequency mode
+* Set "Parallelism" according to the processor power of your computer, default is 4
+* Processing this subset of files took about 6 hours on a laptop with 8 kernels and 16GB RAM
 
