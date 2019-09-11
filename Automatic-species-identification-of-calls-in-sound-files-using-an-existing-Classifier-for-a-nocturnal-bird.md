@@ -23,4 +23,10 @@ _**Settings for Kaleidoscope:**_
 * Settings: 1x time expansion, 1x time expansion, low frequency mode
 * Set "Parallelism" according to the processor power of your computer, default is 4
 * Processing this subset of files took about 6 hours on a laptop with 8 kernels and 16GB RAM
+* After this, you can start with the Classifying process (next step)
 
+### 4.) applying the Classifier
+
+* the Classifier uses two inputs: the .ta-files for each WAV-file to be classified and the Classifier itself (eg. "ClassifEspFrance2019-09-10.learner")
+
+* Use the R-script "Ta_Tc.r" and set the according paths and parametres.
