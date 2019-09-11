@@ -86,4 +86,17 @@ We start by preparing the input files for the Classifier script:
 * we hardcoded the features that are supposed to be used by the Random Forest Classifier. Use this line of code to show you the range of VarSel being used by the Random Forest and hardcode the range (eg. 5:273) in the script: VarSelnum=match(VarSel$V1,colnames(tabase4)) 
 
 * The iterative loop with the calculation of 50 Random Forests with 10 trees each can take a long time (1.5 hours for 285,000 DSEs and 267 features)
+
+* After the loop has finished, we should have a Classifier file, called something like "ClassifEspFrance2019-09-10"
+
+* Verify that all your focus species are included in the Classifier by using: 
+
+> tabase3=fread(paste0("tabase3HF_",GeoFilter,".csv"))
+
+> table(tabase3$Espece)
   
+which will show you the table of the number of all DSEs for each species.
+
+* ClassifEspA$classes shows you the classes inside the classifier
+
+After you verified that everything is right, you can proceed by [APPLYING A CLASSIFIER TO UNKNOWN SOUND FILES]()
