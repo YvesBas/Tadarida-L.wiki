@@ -62,7 +62,7 @@ We start by preparing the input files for the Classifier script:
 
 * VarSel.csv, in this file all the features that we choose to discriminate the species/groups can be selected. In order to produce such a file, open one of your .ta-files and copy the column names into an Excel sheet (transpose them, so that one line corresponds to one feature). Then delete the lines FileName, CallNum, Version, FileDur, SampleRate and save the file as VarSel.csv [format .csv (MS-DOS)]
 
-* SpeciesList.csv, use the file that is on github. It contains many species, also probably those that are not in your dataset. Leave all species in the file and add a species, if you labelled a species in your dataset that is not contained in that file. Save the file as SpeciesList.csv. ATTENTION: this file MUST contain all the species you are interested in. Tadarida will not warn you, if there are .eti-files for species that are not in the SpeciesList.csv file
+* SpeciesList.csv, use the file that is on github. It contains many species, also probably those that are not in your dataset. Leave all species in the file and add a species, if you labelled a species in your dataset that is not contained in that file. Save the file as SpeciesList.csv. ATTENTION: this file MUST contain all the species you are interested in. Tadarida will not warn you, if there are .eti-files for species that are not in the SpeciesList.csv file. ATTENTION: if you want specific classifiers for specific species, put their species name (and not the group name) into column B [Nesp]. Column "Nesp" will be used by the following script to specify the category that the Classifier will be able to discriminate. If there is a group name in that column, the corresponding species will be lumped into that category, even if the species has been labelled
 
 * Open the script write_tabase3HF.r
 
@@ -83,7 +83,7 @@ We start by preparing the input files for the Classifier script:
 * TODO: modify file on github: VarSel=fread("VarSel.csv",h=F)
  AND Predictors=tabase4[,5:273] --> hardcoded the features used
 
-* we hardcoded the features that are supposed to be used by the Random Forest Classifier. Use this line of code to show you the range of VarSel being used by the Random Forest and hardcode the range (eg. 5:273) it in the script: VarSelnum=match(VarSel$V1,colnames(tabase4)) 
+* we hardcoded the features that are supposed to be used by the Random Forest Classifier. Use this line of code to show you the range of VarSel being used by the Random Forest and hardcode the range (eg. 5:273) in the script: VarSelnum=match(VarSel$V1,colnames(tabase4)) 
 
 * The iterative loop with the calculation of 50 Random Forests with 10 trees each can take a long time (1.5 hours for 285,000 DSEs and 267 features)
   
