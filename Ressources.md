@@ -5,6 +5,10 @@
 **Clink, DJ & H Klinck (2019, manuscript)**: gibbonR: An R package for the detection and clasification of acoustic signals using machine learning. [HERE](https://arxiv.org/pdf/1906.02572)
 **the gibbonR package is so brandnew, that you have to install it manually from github :-)** [HERE](https://github.com/DenaJGibbon/gibbonR-package)
 
+## _**Reviews**_
+
+**Gibb, R, E Browning, P Glover-Kapfer & KE Jones (2019)**: Emerging opportunities and challenges for passive acoustics in ecological assessment and monitoring. [HERE](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13101)
+
 ## _**bats**_
 
 **Barataud M (2015)**: Bioacoustics of European bats. - Museum of Natural History, Paris. [HERE](https://www.researchgate.net/publication/275016766_BARATAUD_M_2015_Acoustic_ecology_of_European_bats_Species_Identification_and_Studies_of_Their_Habitats_and_Foraging_Behaviour_Biotope_Editions_Meze_National_Museum_of_Natural_History_Paris_collection_)
