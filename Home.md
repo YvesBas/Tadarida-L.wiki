@@ -1,4 +1,4 @@
-# Welcome to the Tadarida-L wiki!
+# Welcome to the Tadarida wiki!
 
 This is work in progress.
 
