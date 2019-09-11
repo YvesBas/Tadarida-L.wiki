@@ -5,12 +5,6 @@
 **Clink, DJ & H Klinck (2019, manuscript)**: gibbonR: An R package for the detection and clasification of acoustic signals using machine learning. [HERE](https://arxiv.org/pdf/1906.02572)
 **the gibbonR package is so brandnew, that you have to install it manually from github :-)** [HERE](https://github.com/DenaJGibbon/gibbonR-package)
 
-**Ovaskainen et al. (2018)**: Animal Sound Identifier (ASI): software for automated identification of vocal animals. - Ecology Letters 21(8): 1244-1254. [HERE](https://onlinelibrary.wiley.com/doi/full/10.1111/ele.13092)
-
-**Northeast Temperate Network**: SOP 8 - Automated Sound Detection and Classification.(this is a superb manual to using R with the library monitoR) [HERE](https://www.usanpn.org/files/shared/files/NETN%20Acoustic%20Protocol.pdf)
-
-**Katz et al. (2016)**: Tools for automated acoustic monitoring within the R package monitoR. - Bioacoustics 25(2): 197-210. [HERE](https://www.tandfonline.com/eprint/NI5VQSYmyjGTNHFduDgK/full)
-
 ## _**bats**_
 
 **Barataud M (2015)**: Bioacoustics of European bats. - Museum of Natural History, Paris. [HERE](https://www.researchgate.net/publication/275016766_BARATAUD_M_2015_Acoustic_ecology_of_European_bats_Species_Identification_and_Studies_of_Their_Habitats_and_Foraging_Behaviour_Biotope_Editions_Meze_National_Museum_of_Natural_History_Paris_collection_)
@@ -18,10 +12,7 @@
 **Walters CL et al. (2012)**: A continental-scale tool for acoustic identification of
 European bats. - Journal of Applied Ecology 49: 1064-1074. [HERE](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-2664.2012.02182.x/pdf)
 
-**Bas, Y, D Bas & J-F Julien (2017)**: Tadarida: A Toolbox for Animal Detection on Acoustic Recordings. - Journal of Open Research Software. 5(1), article 6(p. 1-8). [HERE](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.154/)
-
 **Rydell, J, S Nyman, J Eklöf, G Jones & D Russo (2017)**: Testing the performance of automated identification of bat echolocation calls: a request for prudence. - Ecological Indicators 78: 416-420. [HERE](http://www.fladdermus.net/wp-content/uploads/2018/01/Rydell-et-al-2017.-.Automated-bat-id.pdf)
-
 
 **Prince et al. (2019)**: Deploying acoustic detection algorithms on low-cost open source acoustic sensors for environmental monitoring: Sensors 19(3): 553. [HERE](https://www.mdpi.com/1424-8220/19/3/553)
 
