@@ -17,7 +17,8 @@ _**Settings for Kaleidoscope:**_
  
 --> After that you should have successfully splitted your WAV files into 5 second chunks
 
-### 2.) & 3.) detecting sound events (DSEs) and extracting features and storage in .ta-files
+### 2.) detecting sound events (DSEs) and 
+### 3.) extracting features and storage in .ta-files
 
 * the files (about 40Gbytes) were treated with the GUI-based TADARIDA-L version 2.1
 * Settings: 1x time expansion, 1x time expansion, low frequency mode
