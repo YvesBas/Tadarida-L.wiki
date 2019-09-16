@@ -6,7 +6,7 @@ For checking ID performance you need manually identified WAV files. In order to 
 
 In our example of _Crex crex_ ID, we applied the Classifier to many thousands of recordings. In order to get a nice representative picture, we wished to manually check the ID result for a representative sample of the automatic IDs. So we wanted to stratify the ID scores (which had a range from 0.0 to 0.81) into 9 classes and then randomly sample 10 WAV files from each class. This results in 90 WAV files which had to be manually checked. These 90 files are then copied to a specified directory for manual checking. An R script "StratifiedSamplingRecordingsCrex.R" was used to perform all these steps.
 
-By sorting the table by ID scores it could be seen that the performance of the Classifier for Crex crex was not as good as we wanted. 
+By sorting the table by ID scores it could be seen that the performance of the Classifier for Crex crex was not as good as we wanted. Group.1 is the name of the WAV file, x is the ID score, ScoreClass is the score class, loudness is 1 for very faint vocalisation and 5 for very loud vocalisation in the WAV file.
 
 ![](https://user-images.githubusercontent.com/14326464/64954681-9f386000-d886-11e9-98df-2123444317a6.PNG)
 
