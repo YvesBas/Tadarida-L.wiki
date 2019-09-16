@@ -14,6 +14,8 @@ Thus it was decided to build a new classifier with more Crex vocalisations in th
 
 When the second Classifier was ready, we wanted to compare the two Classifiers. Receiver operating characteristics (ROC) graphs are useful for organizing classifiers and visualizing their performance. ROC graphs are commonly used in medical decision making, and in recent years have been used increasingly in machine learning (Fawcett 2006).
 
+We used the R package 
+
 References:
 
 **Fawcett, T (2006)**: An introduction to ROC analysis. Pattern Recognition Letters 27: 861-874. [HERE](https://ccrma.stanford.edu/workshops/mir2009/references/ROCintro.pdf)
