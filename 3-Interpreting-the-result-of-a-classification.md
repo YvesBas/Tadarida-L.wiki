@@ -10,9 +10,9 @@ By sorting the table by ID scores it could be seen that the performance of the C
 
 ![](https://user-images.githubusercontent.com/14326464/64954681-9f386000-d886-11e9-98df-2123444317a6.PNG)
 
-![](https://user-images.githubusercontent.com/14326464/64954682-9fd0f680-d886-11e9-862c-e937b4e902cb.PNG)
-
 Astonishingly for loud and clear vocalisations the performance was especially bad (many false negatives), whereas for medium sound level the result was surprisingly good (high amount of true positives).
+
+![](https://user-images.githubusercontent.com/14326464/64954682-9fd0f680-d886-11e9-862c-e937b4e902cb.PNG)
 
 Thus it was decided to build a new classifier with more Crex vocalisations in the training set. We took all the 90 randomly chosen recordings from the procedure explained above and additionally added WAV files with loud and clear vocalisations of Crex crex to the training set. This resulted in a 4x larger set of Crex crex training DSEs. This training set was used to produce Classifier no. 2. Another important difference in the second Classifier was the fact that the subsampling parametre had been set to 11 in the first Classifier and was set to 3 in the second Classifier. Then the second Classifier was built using the process explained in the WIKI subpages.
 
