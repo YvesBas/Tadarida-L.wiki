@@ -50,4 +50,4 @@ _*Use the R-script "Ta_Tc.R" and set the according paths and parametres as follo
 
 * run the script (it can take a long time)
 
-* find the ID results in IdTotalTotal.csv: Group.1 is the name of the WAV-file, then follow the columns with the ID scores for individual species, some aggregate parametres for sound features, Ind is the max ID score in the WAV file and SpMAXF2 is the species/class with that maximum score.
+* you will find the ID results in IdTotalTotal.csv: Group.1 is the name of the WAV-file, then follow the columns with the ID scores for individual species, some aggregate parametres for sound features, Ind is the max ID score in the WAV file and SpMAXF2 is the species/class with that maximum score.
