@@ -98,4 +98,4 @@ which will show you the table of the number of all DSEs for each species.
 
 * ClassifEspA$classes shows you the classes inside the classifier
 
-After you verified that everything is right, you can proceed by [APPLYING A CLASSIFIER TO UNKNOWN SOUND FILES]()
+After you verified that everything is right, you can proceed by [APPLYING A CLASSIFIER TO UNKNOWN SOUND FILES](https://github.com/YvesBas/Tadarida-L/wiki/2-Automatic-species-identification-of-calls-in-sound-files-using-an-existing-Classifier-for-a-nocturnal-bird)
