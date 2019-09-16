@@ -30,21 +30,24 @@ _**Settings for Kaleidoscope:**_
 
 * the Classifier uses two inputs: the .ta-files for each WAV-file to be classified and the Classifier itself (eg. "ClassifEspFrance2019-09-10.learner")
 
-* Use the R-script "Ta_Tc.r" and set the according paths and parametres.
+_*Use the R-script "Ta_Tc.R" and set the according paths and parametres as follows:_*
 
-* ensure that the subscripts ClassifC1.R  AggContacts.R    AggNbSp.R are present in the specified directory
+* ensure that the subscripts ClassifC1.R, AggContacts.R and AggNbSp.R are present in the specified directory --> do not mess around in those files and do not set parametres in those files, all parametres are set in the script "Ta_Tc.R"
 
-* if the .ta-files you produced in step 3.) are in different subdirectories, you can uncomment the appropriate script lines and the script will automatically take all .ta-files in all subfolders and classify them. If not, uncomment the standard path for .ta-files
+* if the .ta-files you produced in step 3.) are in different subdirectories, you can uncomment the appropriate script lines and the script will automatically take all .ta-files in all subfolders and classify them. If not, uncomment the standard path for .ta-files in one single directory
 
 * args[2] = the classifier you want to use
 
 * args[3] = N (unless you have a good reason to set this to other values)
 
-* args[4] = 0 (for audio) or args[4] = 8 (for ultrasound), this applies a highpass filter at 8kHz
+* args[4] = 0 (for audio) or args[4] = 8 (for ultrasound), this applies a highpass filter at 8kHz or no highpass filter
 
-* args[6] = F (set to TRUE, if you would like one .tc-output file per WAV file), however, the total output of all ID scores for all WAV files and detected species will be written to a file called "IdTotalTotal.csv" anyway
+* args[6] = F (set to TRUE, if you would like one .tc-output file per WAV file). Note that the total output of all ID scores for all WAV files and detected species will be written to a file called "IdTotalTotal.csv" anyway
 
 * args[7] = 200 (200 files are processed at one time, used to reduce memory use)
 
 * args[10] = path of the "SpeciesList.csv"-file --> SpeciesList.csv has to be the same as in the building process for the Classifier
 
+* run the script (it can take a long time)
+
+* 
