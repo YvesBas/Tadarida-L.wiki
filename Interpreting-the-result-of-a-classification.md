@@ -4,101 +4,20 @@ Interpreting the result of a classification can be a complex task. Here we give 
 
 For checking ID performance you need manually identified WAV files. In order to cut down the amount of ID work involved, we did the following: 
 
-In our example of _Crex crex_ ID, we applied the Classifier to many thousands of recordings. In order to get a nice representative picture, we wished to manually check the ID result for a representative sample of the automatic IDs. So we wanted to stratify the ID scores (which had a range from 0.0 to 0.81) into 9 classes and then randomly sample 10 WAV files from each class. This results in 90 WAV files which had to be manually checked.
+In our example of _Crex crex_ ID, we applied the Classifier to many thousands of recordings. In order to get a nice representative picture, we wished to manually check the ID result for a representative sample of the automatic IDs. So we wanted to stratify the ID scores (which had a range from 0.0 to 0.81) into 9 classes and then randomly sample 10 WAV files from each class. This results in 90 WAV files which had to be manually checked. These 90 files are then copied to a specified directory for manual checking. An R script "StratifiedSamplingRecordingsCrex.R" was used to perform all these steps.
 
-This script was used to perform this:
-`#####################################################################################
-#
-#   TADARIDA -  a toolbox for Animal Detection on Acoustic Recordings
-#
-#   Bas, Y, D Bas & J-F Julien (2017): Journal of Open Research Software 5: 6. 
-#                                      DOI: https://doi.org/10.5334/jors.154  
-#
-#   StratifiedSamplingRecordingsCrex.R
-#
-#   sample a number of WAV files stratified on the basis of their ID scores
-#   and copy those files to a specific directory for manual checking of the Crex ID
-#   and thus checking the performance of the Classifier
-#
-#   Input:    IdTotalTotal.csv  [ouput file of a classification]
-#             .ta-files of the classification process
-#
-#   Output:   a stratified sampled list of WAV-files evenly sampled from the ID score classes
-#             these WAV files are copied into a selectable folder for easy manual ID
-#
-#   Yves Bas 13-09-2019
-#
-#####################################################################################
+By sorting the table by ID scores it could be seen that the performance of the Classifier for Crex crex was not as good as we wanted. Astonishingly for loud and clear vocalisations the performance was especially bad (many false negatives), whereas for medium sound level the result was surprisingly good (high amount of true positives).
 
-library(data.table)
-setwd("e:/Montpellier/Crex/R_scripts/2019_09_14_Build_Crex_Classifier_2")
-write_directory = getwd()
-# this is the output file of the Classifying process with all the species ID scores
-IdTotTot=fread(paste0(write_directory,"/IdTotalTotal.csv"))
-str(IdTotTot)
-# how many files per ID score class ?
-NSamplePerClass=10
-# where are the WAV files?
-FolderW="n:/00_Audio/Wachtelkoenig_Projekt/2019/subset with ta files"
-# where should the sampled WAV files be copied?
-NewDir=paste0(getwd(),"/FileSelected")
+Thus it was decided to build a new classifier with more Crex vocalisations in the training set. We took all the 90 randomly chosen recordings from the procedure explained above and additionally added WAV files with loud and clear vocalisations of Crex crex to the training set. This resulted in a 4x larger set of Crex crex training DSEs. This training set was used to produce Classifier no. 2. Another important difference in the second Classifier was the fact that the subsampling parametre had been set to 11 in the first Classifier and was set to 3 in the second Classifier. Then the second Classifier was built using the process explained in the WIKI subpages.
 
-# aggregate ID scores of the species of interest (Crecre = Crex crex in this case)
-# to the max ID score per WAV file
-ScoreCrecreMax=aggregate(IdTotTot$Crecre,by=list(IdTotTot$Group.1),FUN=max)
-# Create score classes by rounding to one decimal digit, so classes are 0.1 wide
-ScoreCrecreMax$ScoreClass=round(ScoreCrecreMax$x,1)
-# show distribution of ID scores among the score classes
-table(ScoreCrecreMax$ScoreClass)
+### Comparing the ID results of two different Classifiers
 
-FileSelected=ScoreCrecreMax[0,]
-# loop that is repeated for every score class (0.1 wide)
-for (i in 1:nlevels(as.factor(ScoreCrecreMax$ScoreClass)))
-{
-  # 
-  ScoreSub=subset(ScoreCrecreMax,ScoreCrecreMax$ScoreClass==levels(as.factor(ScoreCrecreMax$ScoreClass))[i])
-  # randomly sample NSamplePerClass files for each score class
-  ScoreSel=ScoreSub[sample.int(nrow(ScoreSub),NSamplePerClass),]
-  # append the selected files to the total file list in FileSelected
-  FileSelected=rbind(FileSelected,ScoreSel)
-}
+When the second Classifier was ready, we wanted to compare the two Classifiers. Receiver operating characteristics (ROC) graphs are useful for organizing classifiers and visualizing their performance. ROC graphs are commonly used in medical decision making, and in recent years have been used increasingly in machine learning (Fawcett 2006).
 
-# make a list of all WAV files in the WAV folder
-ListW=list.files(FolderW,pattern=".wav$",full.names=T,recursive=T)
-# make a list of all files that were sampled 
-PathSel=subset(ListW,basename(ListW) %in% FileSelected$Group.1)
-# a list of all the subdirectories
-SubDirs=basename(dirname(PathSel))
-# account for equal file names 
-# (which can occur if your field recorder does not use a unique site ID in the WAV file name)
-# for example AudioMoth produces this problem
-SubDirsU=unique(SubDirs)
-# create the directory where the sampled WAV files will be copied to
-dir.create(NewDir)
-# create subdirectories
-NewSubDir=paste0(NewDir,"/",SubDirsU)
-for (i in 1:length(NewSubDir))
-{
-dir.create(NewSubDir[i])
-}
+References:
 
-NewNames=paste0(NewDir,"/",SubDirs,"/",basename(PathSel))
-
-file.copy(from=PathSel,to=NewNames)
-
-# names of the WAV files for the manual ID checking table
-# I open this in Excel and then create a column with my manual IDs
-fwrite(FileSelected,paste0(NewDir,"/manualIDcheck.csv"))
-
-############### end of script ##################`
+**Fawcett, T (2006)**: An introduction to ROC analysis. Pattern Recognition Letters 27: 861-874. [HERE](https://ccrma.stanford.edu/workshops/mir2009/references/ROCintro.pdf)
 
 
 
-
-
-
-
-
-
-
-
+ 
