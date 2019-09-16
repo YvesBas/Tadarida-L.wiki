@@ -10,7 +10,7 @@ By sorting the table by ID scores it could be seen that the performance of the C
 
 ![](https://user-images.githubusercontent.com/14326464/64954681-9f386000-d886-11e9-98df-2123444317a6.PNG)
 
-
+![](https://user-images.githubusercontent.com/14326464/64954682-9fd0f680-d886-11e9-862c-e937b4e902cb.PNG)
 
 Astonishingly for loud and clear vocalisations the performance was especially bad (many false negatives), whereas for medium sound level the result was surprisingly good (high amount of true positives).
 
