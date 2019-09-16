@@ -8,7 +8,7 @@ In our example of _Crex crex_ ID, we applied the Classifier to many thousands of
 
 By sorting the table by ID scores it could be seen that the performance of the Classifier for Crex crex was not as good as we wanted. 
 
-https://user-images.githubusercontent.com/14326464/64954385-ba56a000-d885-11e9-8149-f63a5bd76f3f.PNG
+![](https://user-images.githubusercontent.com/14326464/64954681-9f386000-d886-11e9-98df-2123444317a6.PNG)
 
 
 
