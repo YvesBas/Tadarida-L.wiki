@@ -31,3 +31,20 @@ _**Settings for Kaleidoscope:**_
 * the Classifier uses two inputs: the .ta-files for each WAV-file to be classified and the Classifier itself (eg. "ClassifEspFrance2019-09-10.learner")
 
 * Use the R-script "Ta_Tc.r" and set the according paths and parametres.
+
+* ensure that the subscripts ClassifC1.R  AggContacts.R    AggNbSp.R are present in the specified directory
+
+* if the .ta-files you produced in step 3.) are in different subdirectories, you can uncomment the appropriate script lines and the script will automatically take all .ta-files in all subfolders and classify them. If not, uncomment the standard path for .ta-files
+
+* args[2] = the classifier you want to use
+
+* args[3] = N (unless you have a good reason to set this to other values)
+
+* args[4] = 0 (for audio) or args[4] = 8 (for ultrasound), this applies a highpass filter at 8kHz
+
+* args[6] = F (set to TRUE, if you would like one .tc-output file per WAV file), however, the total output of all ID scores for all WAV files and detected species will be written to a file called "IdTotalTotal.csv" anyway
+
+* args[7] = 200 (200 files are processed at one time, used to reduce memory use)
+
+* args[10] = path of the "SpeciesList.csv"-file --> SpeciesList.csv has to be the same as in the building process for the Classifier
+
