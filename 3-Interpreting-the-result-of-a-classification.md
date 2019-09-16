@@ -6,7 +6,13 @@ For checking ID performance you need manually identified WAV files. In order to 
 
 In our example of _Crex crex_ ID, we applied the Classifier to many thousands of recordings. In order to get a nice representative picture, we wished to manually check the ID result for a representative sample of the automatic IDs. So we wanted to stratify the ID scores (which had a range from 0.0 to 0.81) into 9 classes and then randomly sample 10 WAV files from each class. This results in 90 WAV files which had to be manually checked. These 90 files are then copied to a specified directory for manual checking. An R script "StratifiedSamplingRecordingsCrex.R" was used to perform all these steps.
 
-By sorting the table by ID scores it could be seen that the performance of the Classifier for Crex crex was not as good as we wanted. Astonishingly for loud and clear vocalisations the performance was especially bad (many false negatives), whereas for medium sound level the result was surprisingly good (high amount of true positives).
+By sorting the table by ID scores it could be seen that the performance of the Classifier for Crex crex was not as good as we wanted. 
+
+https://user-images.githubusercontent.com/14326464/64954385-ba56a000-d885-11e9-8149-f63a5bd76f3f.PNG
+
+
+
+Astonishingly for loud and clear vocalisations the performance was especially bad (many false negatives), whereas for medium sound level the result was surprisingly good (high amount of true positives).
 
 Thus it was decided to build a new classifier with more Crex vocalisations in the training set. We took all the 90 randomly chosen recordings from the procedure explained above and additionally added WAV files with loud and clear vocalisations of Crex crex to the training set. This resulted in a 4x larger set of Crex crex training DSEs. This training set was used to produce Classifier no. 2. Another important difference in the second Classifier was the fact that the subsampling parametre had been set to 11 in the first Classifier and was set to 3 in the second Classifier. Then the second Classifier was built using the process explained in the WIKI subpages.
 
