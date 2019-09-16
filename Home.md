@@ -1,6 +1,6 @@
 # Welcome to the Tadarida wiki!
 
-Tadarida is a software package to perform automatic clasification of animal vocalisations in recordings. It consists of three parts, Tadarida-L, Tadarida-D and Tadarida-C. Make sure you have read the paper before you proceed.
+Tadarida is a software package to perform automatic clasification of animal vocalisations in recordings. It consists of three parts, Tadarida-L, Tadarida-D and Tadarida-C. We invite you to read the paper on Tadarida before you proceed [HERE](https://github.com/YvesBas/Tadarida-L/wiki/Ressources).
 
 There are detailed manuals for each of the three parts of Tadarida. They explain many of the terms used in this WIKI and many of the concepts behind the functioning of Tadarida.
 
