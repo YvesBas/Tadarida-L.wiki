@@ -12,8 +12,23 @@ As noted in the WIKI subpage on Comparing performance of classifiers, we use ROC
 
 
 
+We used ROC curves and AUC to evaluate the different Classifiers:
 
+![](https://user-images.githubusercontent.com/14326464/65076362-2249db00-d999-11e9-910d-821086958d2a.png)
 
+Black: 1.) "ClassifEspFrance2019-09-10.learner", initial model, 100 training files, 19 classes, subSampling = 11
+
+Green: 2.) "ClassifEspFrance2019-09-14.learner", 320 training files, 20 classes, subSampling = 3
+
+Blue: 3.) "ClassifEspFrance2019-09-16.learner", same training data as Blue, 20 classes, subSampling = 5
+
+Red: 4.) “ClassifEspFrance2019-09-17.learner”, 420 training files, 26 classes, added ID classes: Alaarv, rain, wind, Embcit
+
+Darkgreen: 5.)  “ClassifEspFrance2019-09-17no_5.learner”, same training as 4.), include only classes with more than 1000 DSEs, 20 classes, all mammals in mamm
+
+Purple: 6.) “ClassifEspFrance2019-09-17_no6.learner”, same training as 4.), only 7 classes: mamm, piaf, noise, Crex, Embcit, Locnae, Alaarv
+
+Orange: 7.) “ClassifEspFrance2019-09-17no_7.learner”, same training as 4.), include all classes with more than 250 DSEs, 34 classes
 
 
 
