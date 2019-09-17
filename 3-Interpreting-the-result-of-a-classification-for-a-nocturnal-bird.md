@@ -14,11 +14,13 @@ Astonishingly for loud and clear vocalisations the performance was especially ba
 
 ![](https://user-images.githubusercontent.com/14326464/64954682-9fd0f680-d886-11e9-862c-e937b4e902cb.PNG)
 
-Thus it was decided to build a new classifier with more Crex vocalisations in the training set. We took all the 90 randomly chosen recordings from the procedure explained above and additionally added WAV files with loud and clear vocalisations of Crex crex to the training set. This resulted in a 4x larger set of Crex crex training DSEs. This training set was used to produce Classifier no. 2. Another important difference in the second Classifier was the fact that the subsampling parametre had been set to 11 in the first Classifier and was set to 3 in the second Classifier. Then the second Classifier was built using the process explained in the WIKI subpages.
+Thus it was decided to build a new classifier with more Crex vocalisations in the training set. We took all the 90 randomly chosen recordings from the procedure explained above and additionally added WAV files with loud and clear vocalisations of Crex crex to the training set. This resulted in a 4x larger set of Crex crex training DSEs. This training set was used to produce Classifier no. 2. Another important difference in the second Classifier was the fact that the subsampling parametre had been set to 11 in the first Classifier and was set to 3 in the second Classifier. This should increase the weight of the Crex crex training files in the build process in the Random Forest. Then the second Classifier was built using the process explained in the WIKI subpages.
 
 ### Comparing the ID results of two different Classifiers
 
-When the second Classifier was ready, we wanted to compare the two Classifiers. Receiver operating characteristics (ROC) graphs are useful for organizing classifiers and visualizing their performance. ROC graphs are commonly used in medical decision making, and in recent years have been used increasingly in machine learning (Fawcett 2006).
+When the second Classifier was ready, we wanted to compare the two Classifiers. For that purpose we need a data set of WAV files to use as a test for both Classifiers (so both Classifiers are tested with the same set of WAV files). We randomly sampled 100 WAV files from the training data set (using the R-script "StratifiedSamplingRecordingsCrex.R" on the first Classifier). Then we applied the Classifiers to that set of WAV files and wrote the output, ie. the ID scores for the species _Crex crex_ to a csv.-file. Then we added another column for the _Crex crex_ ID scores of the second Classifier. These ID scores of the two different classifiers on the selected 100 WAV files are now the basis for the performance check. 
+
+Receiver operating characteristics (ROC) graphs are useful for organizing classifiers and visualizing their performance. ROC graphs are commonly used in medical decision making, and in recent years have been used increasingly in machine learning (Fawcett 2006).
 
 We used the R package 
 
