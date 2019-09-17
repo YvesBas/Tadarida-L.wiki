@@ -55,6 +55,10 @@ _**Settings for Kaleidoscope:**_
 
 In order for the Random Forest algorithm (in Tadarida-C) to work optimally, it is useful to train a Classifier with many different sounds, not only the desired species (_Crex crex_ in this case) and noise events, but also other species. For this purpose, we used already labelled data for other species emitting sound in the audible range. This data was provided by NN and consisted of about 60Gbytes of WAV data. These data were previously treated in the same way as the _Crex crex_ data [detection of sound events with feature extraction and subsequent manual labelling]
 
+A summary of the steps undertaken for compiling the training data for the initial and the following Classifiers is shown in this graph:
+
+ 
+
 5.) BUILDING THE CLASSIFIER
 
 We start by preparing the input files for the Classifier script:
