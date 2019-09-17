@@ -57,7 +57,7 @@ In order for the Random Forest algorithm (in Tadarida-C) to work optimally, it i
 
 A summary of the steps undertaken for compiling the training data for the initial and the following Classifiers is shown in this graph:
 
- 
+ ![Training data handling](https://user-images.githubusercontent.com/14326464/65042131-86987a80-d958-11e9-95ec-3494fcdde3e0.png)
 
 5.) BUILDING THE CLASSIFIER
 
