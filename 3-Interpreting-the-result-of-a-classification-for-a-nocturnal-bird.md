@@ -20,9 +20,9 @@ Thus it was decided to build a new classifier with more Crex vocalisations in th
 
 When the second Classifier was ready, we wanted to compare the two Classifiers. For that purpose we need a data set of WAV files to use as a test for both Classifiers (so both Classifiers are tested with the very SAME set of WAV files). We randomly sampled 100 WAV files from the WAV file data set (which had not been previously used as training data) (using the R-script "StratifiedSamplingRecordingsCrex.R" on the first Classifier). Then we applied the Classifiers to that set of WAV files and wrote the output, ie. the ID scores for the species _Crex crex_ to a csv.-file. Then we added another column for the _Crex crex_ ID scores of the second Classifier. These ID scores of the two different classifiers on the selected 100 WAV files are now the basis for the performance check. 
 
-Receiver operating characteristics (ROC) graphs are useful for organizing classifiers and visualizing their performance. ROC graphs are commonly used in medical decision making, and in recent years have been used increasingly in machine learning (Fawcett 2006). They are 
+Receiver operating characteristics (ROC) graphs are useful for organizing classifiers and visualizing their performance. ROC graphs are commonly used in medical decision making, and in recent years have been used increasingly in machine learning (Fawcett 2006). They are based on the confusion matrix containing the real ID result and the predicted ID result based an the ID score for _Crex crex_ and a specified threshold. If we vary this threshold and plot the results of the TRUE Positives against the FALSE Positives, we get the ROC curve. Refer to the excellent introduction by Fawcett (2006) for more detail.
 
-We used the R package 
+We used the R package pROC for calculating and plotting ROC curves and calculating the area under the curve (AUC) with this package. We provide the R script "ROC_curves_AUC.R" that we used for that purpose. 
 
 References:
 
