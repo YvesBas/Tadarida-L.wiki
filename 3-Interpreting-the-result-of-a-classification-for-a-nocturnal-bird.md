@@ -1,6 +1,6 @@
 Interpreting the result of a classification can be a complex task. Here we give some examples of analysis steps you can perform on your ID results.
 
-### Checking ID performance
+### Checking ID performance of the Classifier you built
 
 For checking ID performance you need manually identified WAV files. In order to cut down the amount of ID work involved, we did the following: 
 
