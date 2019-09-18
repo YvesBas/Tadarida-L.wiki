@@ -4,13 +4,13 @@ If you have evaluated your Classifier and you would like to find ways to improve
 
 * add more training data: we added more training data to account for difficult situations with low signal level, loud noise, and loud vocalisations in order to widen the spectrum of different soundscape situations where Crex crex could occur
 
-* group species to classes, so the Classifier has less classes to identify: the 6th model takes this to an extreme: all birds were lumped into the piaf class, except for "Alaarv", "Locnae", and "Embcit" (which tended to be misidentified as _Crex crex_ in previous models) and all mammals were grouped into class "mamm" 
+* group species to classes (to be specified in the 2nd column of the SpeciesList.csv file), so the Classifier has less classes to identify: the 6th model takes this to an extreme: all birds were lumped into the piaf class, except for "Alaarv", "Locnae", and "Embcit" (which tended to be misidentified as _Crex crex_ in previous models) and all mammals were grouped into class "mamm" and all noise events (wind, rain etc.) to "noise" class 
 
-* add more classes for the Classifier to identify (to be specified in the 2nd column of the SpeciesList.csv file): we took two different approaches here: 1st, looking at the number of detected sound events labelled (DSE) for each ID class and taking only the classes with number of DSEs exceeding a certain threshold (eg. 1000, or 250); 2nd to look for species in separate classes that sound similar to _Crex crex_ or vocalise in the same range: for example 
+* add more classes for the Classifier to identify (to be specified in the 2nd column of the SpeciesList.csv file): we took two different approaches here: 1st, looking at the number of detected sound events labelled (DSE) for each ID class and taking only the classes with number of DSEs exceeding a certain threshold (eg. 1000, or 250); 2nd to look for species in separate classes that sound similar to _Crex crex_ or vocalise in the same range: for example Alauda arvensis "Alaarv", Locustella naevia "Locnae", Caprimulgus europaeus "Capeur", "wind", "rain" etc.
+
+So, basically, this is an interesting, iterative process of building new Classifiers (using scripts: write_tabase3HF.R and buildClassif_HF.R) and applying these newly built Classifiers to a test data set (using scripts: Ta_Tc.R). We used a dataset with 100 randomly chosen WAV files from the big bunch of recordings we had, ensuring that the chosen WAV files were NOT previously used to train the Classifier AND every new model was tested on these SAME 100 files.
 
 As noted in the WIKI subpage on Comparing performance of classifiers, we use ROC curves and AUC for comparison of our different Classifiers. We present here the evolution from our first _Crex crex_ Classifier to the final Classifier that we plan to apply to our whole very large dataset (400GB of WAV file data).
-
-
 
 We used ROC curves and AUC to evaluate the different Classifiers:
 
