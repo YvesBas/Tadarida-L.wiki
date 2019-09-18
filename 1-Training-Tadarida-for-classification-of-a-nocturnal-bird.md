@@ -43,7 +43,7 @@ _**Settings for Kaleidoscope:**_
 
 3.) LABELLING WITH TADARIDA-L
 
-* about 100 files were chosen (about 10 files from every recorder) and every DSE labelled as "Crecre" or "noise"
+* 114 files were chosen (about 10 files from every recorder) and every DSE labelled as "Crecre" or "noise"
 * Species: Crecre is abbr. for Crex crex
 * Type: terr is territorial call
 * Confidence: 3 means low risk of misidentification [sometimes the wav-file had to be played in VLC to ensure proper ID]
