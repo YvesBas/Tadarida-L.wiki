@@ -24,7 +24,7 @@ We used ROC curves and AUC to evaluate the different Classifiers:
 | 4 red | 84.5% | 26 | 8044 | 5 | Alaarv amph Bostau Capcap Cerela chirp Crecre Embcit Loclus Locnae mamm noise Nyclei Nycnoc Oviari piaf Pippip Pippyg plane Pleaur rain Ratnor Tetvir Vulvul wind wings | 
 | 5 darkgreen | 81.9% | 20 | 8044 | 5 | Alaarv amph bat Cerela Crecre Embcit Erirub Locnae Lusmeg mamm noise piaf rain Scorus Sylatr Tetvir Trotro Turmer Turphi wind | 
 | 6 purple | 80.5% |  7 | 8044 | 5 | Alaarv Crecre Embcit Locnae mamm noise piaf | 
-| 7 orange | 84.4% | 34 | 8044 | 5 | L/R | 
+| 7 orange | 84.4% | 34 | 8044 | 5 | Acrsci Alaarv Ansbra Antpra Anttri Canfam Capeur Cetcet Chlchl Chrrid Corfru Crecre elec Embcit Erirub Homsap Locnae Lusmeg mamm noise Phycol Physib Phytro piaf Picpic rain Scorus Sylatr Tetvir Trotro Turmer Turphi Turvis wind | 
 
 
 
