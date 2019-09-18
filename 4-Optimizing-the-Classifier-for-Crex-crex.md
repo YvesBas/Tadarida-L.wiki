@@ -18,8 +18,7 @@ We used ROC curves and AUC to evaluate the different Classifiers:
 
 | CLASSIFIER | AUC | no. of classes | no. of Crex DSEs | subSamp | Classes included |
 | --- | --- | --- | --- | --- | --- |   
-| 1 black | 73.8 % | 19 | 1421 | 11 | "amph"   "Bostau" "Capcap" "Cerela" "chirp"  "Crecre" "mamm"   "noise"  "Nyclei" "Nycnoc" "Oviari" "piaf"   "Pippip" "Pippyg" "plane"  "Ratnor" "Tetvir" "Vulvul" "wings"
-|    
+| 1 black | 73.8 % | 19 | 1421 | 11 | amph Bostau Capcap Cerela chirp Crecre mamm noise Nyclei Nycnoc Oviari piaf Pippip Pippyg plane Ratnor Tetvir Vulvul wings |    
 | 2 green | 78.5 % | 20 | 6717 | 3 | VCC |  
 | 3 blue | 78.4 % | 20 | 6717 | 5 | CLK | 
 | 4 red | 84.5 % | 26 | 8044 | 5 | WS | 
