@@ -12,4 +12,7 @@ In order for a beginner to start with, we provide an example based an a nocturna
 
 2.) automatic ID using an existing Classifier
 
-3.) interpret classification results and improvement of the Classifier
+3.) interpret classification results 
+
+4.) improvement of the Classifier
+
