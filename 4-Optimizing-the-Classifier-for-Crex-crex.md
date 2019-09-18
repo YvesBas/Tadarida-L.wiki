@@ -14,7 +14,7 @@ As noted in the WIKI subpage on Comparing performance of classifiers, we use ROC
 
 We used ROC curves and AUC to evaluate the different Classifiers:
 
-![](https://user-images.githubusercontent.com/14326464/65076362-2249db00-d999-11e9-910d-821086958d2a.png)
+![Performance comparison of seven Clasifiers for Crex crex tested on the same test WAV files set (N=100)](https://user-images.githubusercontent.com/14326464/65145108-0554ec80-da19-11e9-9415-d6de12997be0.png)
 
 Black: 1.) "ClassifEspFrance2019-09-10.learner", initial model, 100 training files, 19 classes, subSampling = 11
 
