@@ -24,7 +24,7 @@ Receiver operating characteristics (ROC) graphs are useful for organizing classi
 
 We used the R package pROC for calculating and plotting ROC curves and calculating the area under the curve (AUC) with this package. We provide the R script "ROC_curves_AUC.R" that we used for that purpose.
 
-This picture gives the initial example of comparing the first two Classifiers in terms of their overall performance using ROC curves and the area under these curves (AUC). You can see that there is some improvement in the 2nd model compared to the 2nd model. See the WIKI page "" 
+This picture gives the initial example of comparing the first two Classifiers in terms of their overall performance using ROC curves and the area under these curves (AUC). You can see that there is some improvement in the 2nd model compared to the 2nd model. See the following [WIKI page](https://github.com/YvesBas/Tadarida-L/wiki/4-Optimizing-the-Classifier-for-Crex-crex) for further approaches to optimize the model / Classifier.  
  
 
 References:
