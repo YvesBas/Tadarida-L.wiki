@@ -1,12 +1,12 @@
 If you have evaluated your Classifier and you would like to find ways to improve it, there are numerous options to do this. We cannot even give a representative sample of all of these options, but we will give some ways that we tried for our specific example dataset on the nocturnal bird species _Crex crex_.
 
-* adjust subSampling parameter setting
+* adjust subSampling parameter setting: lower values put more emphasis on our _Crex crex_ training data, so from the first model using 11, we went to 3 for the second, and 5 for the third and following models 
 
-* add more training data
+* add more training data: we added more training data to account for difficult situations with low signal level, loud noise, and loud vocalisations in order to widen the spectrum of different soundscape situations where Crex crex could occur
 
-* group species to classes, so the Classifier has less classes to identify
+* group species to classes, so the Classifier has less classes to identify: the 6th model takes this to an extreme: all birds were lumped into the piaf class, except for "Alaarv", "Locnae", and "Embcit" (which tended to be misidentified as _Crex crex_ in previous models) and all mammals were grouped into class "mamm" 
 
-* add more classes for the Classifier to identify
+* add more classes for the Classifier to identify (to be specified in the 2nd column of the SpeciesList.csv file): we took two different approaches here: 1st, looking at the number of detected sound events labelled (DSE) for each ID class and taking only the classes with number of DSEs exceeding a certain threshold (eg. 1000, or 250); 2nd to look for species in separate classes that sound similar to _Crex crex_ or vocalise in the same range: for example 
 
 As noted in the WIKI subpage on Comparing performance of classifiers, we use ROC curves and AUC for comparison of our different Classifiers. We present here the evolution from our first _Crex crex_ Classifier to the final Classifier that we plan to apply to our whole very large dataset (400GB of WAV file data).
 
@@ -26,5 +26,7 @@ We used ROC curves and AUC to evaluate the different Classifiers:
 | 6 purple | 80.5% |  7 | 8044 | 5 | Alaarv Crecre Embcit Locnae mamm noise piaf | 
 | 7 orange | 84.4% | 34 | 8044 | 5 | Acrsci Alaarv Ansbra Antpra Anttri Canfam Capeur Cetcet Chlchl Chrrid Corfru Crecre elec Embcit Erirub Homsap Locnae Lusmeg mamm noise Phycol Physib Phytro piaf Picpic rain Scorus Sylatr Tetvir Trotro Turmer Turphi Turvis wind | 
 
+More potential improvements could be:
 
+* increase the time resolution of TADARIDA: the time- and frequency resolution of a discrete Fast Fourier Transform (FFT) are dependent on the FFT size and are inversely correlated with each other. TADARIDA uses a fixed FFT size and has a time resolution of about 2.5ms with recordings at a sample rate of 48ksps. This resolution -however- could be too small to distinguish certain types of vocalisations properly (eg. warblers vs. Crex vs. ). One could try to change the sample rate in the WAV file header to a 5x / 10x lower sample rate and redo the analysis again to have higher time resolution. At the same time, the caveat would be a loss in frequency resolution of the same dimension . . .  
 
