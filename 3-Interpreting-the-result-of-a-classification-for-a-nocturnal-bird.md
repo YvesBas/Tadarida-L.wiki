@@ -14,7 +14,7 @@ Astonishingly for loud and clear vocalisations the performance was especially ba
 
 ![](https://user-images.githubusercontent.com/14326464/64954682-9fd0f680-d886-11e9-862c-e937b4e902cb.PNG)
 
-Thus it was decided to build a new classifier with more Crex vocalisations in the training set. We took all the 90 randomly chosen recordings from the procedure explained above and additionally added WAV files with loud and clear vocalisations of Crex crex to the training set. This resulted in a 4x larger set of Crex crex training DSEs. This training set was used to produce Classifier no. 2. Another important difference in the second Classifier was the fact that the subsampling parametre had been set to 11 in the first Classifier and was set to 3 in the second Classifier. This should increase the weight of the Crex crex training files in the build process in the Random Forest. Then the second Classifier was built using the process explained in the WIKI subpages.
+Thus it was decided to build a new classifier with more Crex vocalisations in the training set. We took all the randomly chosen recordings from the procedure explained above and additionally added WAV files with loud and clear vocalisations of _Crex crex_ to the training set (173 files). This resulted in a set of 6717 _Crex crex_ training DSEs (1421 DSEs in the 1st model). This training set was used to produce Classifier no. 2. Another important difference in the second Classifier was the fact that the subsampling parametre had been set to 11 in the first Classifier and was set to 3 in the second Classifier. This should increase the weight of the Crex crex training files in the build process in the Random Forest. Then the second Classifier was built using the process explained in the WIKI subpages.
 
 ### Comparing the ID results of two (or more) different Classifiers
 
@@ -22,7 +22,10 @@ When the second Classifier was ready, we wanted to compare the two Classifiers. 
 
 Receiver operating characteristics (ROC) graphs are useful for organizing classifiers and visualizing their performance. ROC graphs are commonly used in medical decision making, and in recent years have been used increasingly in machine learning (Fawcett 2006). They are based on the confusion matrix containing the real ID result and the predicted ID result based an the ID score for _Crex crex_ and a specified threshold. If we vary this threshold and plot the results of the TRUE Positives against the FALSE Positives, we get the ROC curve. Refer to the excellent introduction by Fawcett (2006) for more detail.
 
-We used the R package pROC for calculating and plotting ROC curves and calculating the area under the curve (AUC) with this package. We provide the R script "ROC_curves_AUC.R" that we used for that purpose. 
+We used the R package pROC for calculating and plotting ROC curves and calculating the area under the curve (AUC) with this package. We provide the R script "ROC_curves_AUC.R" that we used for that purpose.
+
+This picture gives the initial example of comparing the first two Classifiers in terms of their overall performance using ROC curves and the area under these curves (AUC). You can see that there is some improvement in the 2nd model compared to the 2nd model. See the WIKI page "" 
+ 
 
 References:
 
