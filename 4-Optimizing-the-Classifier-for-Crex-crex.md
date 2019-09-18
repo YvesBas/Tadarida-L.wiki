@@ -18,13 +18,13 @@ We used ROC curves and AUC to evaluate the different Classifiers:
 
 | CLASSIFIER | AUC | no. of classes | no. of Crex DSEs | subSamp | Classes included |
 | --- | --- | --- | --- | --- | --- |   
-| 1 | 73.8 % | 19 | 1421 | 11 | GND |    
-| 2 | 78.5 % | 20 | 6717 | 3 | VCC |  
-| 3 | 78.4 % | 20 | 6717 | 5 | CLK | 
-| 4 | 84.5 % | 26 | 8044 | 5 | WS | 
-| 5 | 81.9 % | 20 | 8044 | 5 | -- | 
-| 6 | 80.5 % |  7 | 8044 | 5 | SD | 
-| 7 | 84.4 % | 34 | 8044 | 5 | L/R | 
+| 1 black | 73.8 % | 19 | 1421 | 11 | GND |    
+| 2 green | 78.5 % | 20 | 6717 | 3 | VCC |  
+| 3 blue | 78.4 % | 20 | 6717 | 5 | CLK | 
+| 4 red | 84.5 % | 26 | 8044 | 5 | WS | 
+| 5 darkgreen | 81.9 % | 20 | 8044 | 5 | -- | 
+| 6 purple | 80.5 % |  7 | 8044 | 5 | SD | 
+| 7 orange | 84.4 % | 34 | 8044 | 5 | L/R | 
 
 Black: 1.) "ClassifEspFrance2019-09-10.learner", initial model, 100 training files, 19 classes, subSampling = 11
 
