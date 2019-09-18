@@ -26,7 +26,7 @@ We used the R package pROC for calculating and plotting ROC curves and calculati
 
 This picture gives the initial example of comparing the first two Classifiers in terms of their overall performance using ROC curves and the area under these curves (AUC). You can see that there is some improvement in the 2nd model compared to the 2nd model. See the following [WIKI page](https://github.com/YvesBas/Tadarida-L/wiki/4-Optimizing-the-Classifier-for-Crex-crex) for further approaches to optimize the model / Classifier.  
  
-![](https://user-images.githubusercontent.com/14326464/65157333-dba7bf80-da30-11e9-8818-193c1a7daf75.PNG)
+![](https://user-images.githubusercontent.com/14326464/65157671-64bef680-da31-11e9-8230-f8f25b41ff41.PNG)
 
 References:
 
