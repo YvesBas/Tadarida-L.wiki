@@ -6,13 +6,13 @@ There are detailed manuals for each of the three parts of Tadarida. They explain
 
 Tadarida is work in progress and has many functions which have been used in many different contexts.
 
-In order for a beginner to start with, we provide an example based an a nocturnal bird, Crex crex to show main functions of Tadarida. These examples show how to:
+In order for a beginner to start with, we provide an example based an a nocturnal bird, Crex crex to show main functions of Tadarida. This example is used to show how to:
 
-1.) train Tadarida with a training set of WAV files and build a Classifier for later automatic ID of recordings
+1.) Train Tadarida with a training set of WAV files and build a Classifier for later automatic ID of recordings
 
-2.) automatic ID using an existing Classifier
+2.) Automatic ID of recordings using an existing Classifier
 
-3.) interpret classification results 
+3.) Interpret classification results 
 
-4.) improvement of the Classifier
+4.) Optimize / improve a Classifier
 
