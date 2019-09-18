@@ -16,6 +16,16 @@ We used ROC curves and AUC to evaluate the different Classifiers:
 
 ![Performance comparison of seven Clasifiers for Crex crex tested on the same test WAV files set (N=100)](https://user-images.githubusercontent.com/14326464/65145108-0554ec80-da19-11e9-9415-d6de12997be0.png)
 
+| CLASSIFIER | AUC | no. of classes | no. of Crex DSEs | subSamp | Classes included |
+| --- | --- | --- | --- | --- | --- |   
+| 1 | 73.8 % | 19 |     GND | GND | GND |    
+| 2 | 78.5 % | 20 |    VCC | VCC | VCC |  
+| 3 | 78.4 % | 20 | CLK | CLK | CLK | 
+| 4 | 84.5 % | 26 | WS | WS | WS | 
+| 5 | 81.9 % | 20 | SD | SD | -- | 
+| 6 | 80.5 % |  7 | -- | -- | SD | 
+| 7 | 84.4 % | 34 | L/R | -- | L/R | 
+
 Black: 1.) "ClassifEspFrance2019-09-10.learner", initial model, 100 training files, 19 classes, subSampling = 11
 
 Green: 2.) "ClassifEspFrance2019-09-14.learner", 320 training files, 20 classes, subSampling = 3
