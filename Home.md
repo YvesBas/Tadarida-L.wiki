@@ -1,6 +1,6 @@
 # Welcome to the Tadarida wiki!
 
-Tadarida is a software Toolbox for Animal Detection on Acoustic Recordings. It consists of three parts, Tadarida-L, Tadarida-D and Tadarida-C. We invite you to read the paper on Tadarida before you proceed [HERE](https://github.com/YvesBas/Tadarida-L/wiki/Ressources).
+Tadarida is a software Toolbox for Animal Detection on Acoustic Recordings. It consists of three parts, Tadarida-L, Tadarida-D and Tadarida-C. We invite you to read the paper on Tadarida before you proceed [HERE](https://github.com/YvesBas/Tadarida-L/wiki/5-Resources).
 
 There are detailed manuals for each of the three parts of Tadarida. They explain many of the terms used in this WIKI and many of the concepts behind the functioning of Tadarida.
 
